@@ -1,0 +1,7 @@
+{
+  "name": "meu-projeto-mobile",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
