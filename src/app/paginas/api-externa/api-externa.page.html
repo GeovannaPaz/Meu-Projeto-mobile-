@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar color="secondary">
+    <ion-buttons slot="start">
+      <ion-back-button text="Voltar" defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Usuários da API</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" style="--background: #fff;">
+  <ion-list lines="full">
+    <ion-item *ngFor="let item of dados">
+      <ion-avatar slot="start">
+        <img [src]="'https://i.pravatar.cc/150?u=' + item.id" />
+      </ion-avatar>
+      <ion-label>
+        <h2 style="color: #000; font-weight: bold;">{{ item.name }}</h2>
+        <p style="color: #666;">{{ item.email }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar color="tertiary">
+    <ion-buttons slot="start">
+      <ion-back-button text="Voltar" defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Gerenciar Tarefas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding" style="--background: #ffffff;">
+  <div style="margin-bottom: 20px;">
+    <ion-item fill="outline" style="--background: #ffffff; --border-radius: 10px;">
+      <ion-input label="Nova Tarefa" labelPlacement="floating" [(ngModel)]="novoItem" placeholder="Ex: Estudar Ionic"></ion-input>
+      <ion-button slot="end" fill="clear" (click)="adicionar()">
+        <ion-icon name="add-circle" size="large" color="primary"></ion-icon>
+      </ion-button>
+    </ion-item>
+  </div>
+
+  <h3 style="color: #000000; font-weight: bold; margin-left: 5px;">Minhas Atividades</h3>
+
+  <ion-list lines="none">
+    <ion-item *ngFor="let item of itens$ | async" style="--background: #f9f9f9; margin-bottom: 10px; border-radius: 10px;">
+      <ion-label style="color: #494949;">{{ item.nome }}</ion-label>
+      <ion-button slot="end" fill="clear" (click)="remover(item.id)">
+        <ion-icon name="trash-outline" color="danger"></ion-icon>
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>

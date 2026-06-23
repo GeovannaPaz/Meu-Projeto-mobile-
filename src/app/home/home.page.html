@@ -1,20 +1,24 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Meu Projeto Mobile</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
-
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+<ion-content class="ion-padding">
+  <div style="text-align: center; margin-top: 50px;">
+    <h2 style="color: #000; font-weight: bold;">Olá, Geovanna!</h2>
+    <p style="color: #666;">Selecione uma funcionalidade abaixo:</p>
   </div>
+
+  <!-- Botão para a API -->
+  <ion-button expand="block" routerLink="/api-externa" color="secondary" style="margin-top: 30px;">
+    <ion-icon name="globe-outline" slot="start"></ion-icon>
+    Ver Usuários da API
+  </ion-button>
+
+  <!-- Botão para o Firebase -->
+  <ion-button expand="block" routerLink="/firebase-crud" color="tertiary" style="margin-top: 15px;">
+    <ion-icon name="cloud-upload-outline" slot="start"></ion-icon>
+    Gerenciar Tarefas
+  </ion-button>
 </ion-content>
