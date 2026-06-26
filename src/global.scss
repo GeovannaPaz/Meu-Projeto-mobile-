@@ -36,5 +36,13 @@
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
 
-:root { --ion-background-color: #ffffff; }
-ion-content { --background: #ffffff; }
+
+.ion-padding {
+  --padding-start: 16px;
+  --padding-end: 16px;
+}
+
+
+h1, h2, h3, h4, p, ion-label {
+  color: var(--ion-text-color);
+}

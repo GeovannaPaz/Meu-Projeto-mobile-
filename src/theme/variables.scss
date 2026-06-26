@@ -1,2 +1,20 @@
-// For information on how to create your own theme, please refer to:
-// https://ionicframework.com/docs/theming/
+
+:root {
+  --ion-background-color: #ffffff;
+  --ion-text-color: #000000; // Letra preta para fundo branco
+
+  // Cores dos botões
+  --ion-color-primary: #3880ff;
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-tertiary: #5260ff;
+}
+
+// TEMA ESCURO 
+@media (prefers-color-scheme: dark) {
+  body {
+    --ion-background-color: #121212;
+    --ion-text-color: #ffffff; // Letra branca para fundo escuro
+    
+    --ion-item-background: #1e1e1e;
+  }
+}
